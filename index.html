@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>To do List</title>
+</head>
+<body>
+    <h1>To do List</h1>
+    
+    <div id="main-content">
+        <form id="todo-form">
+            <h2>Adicione a Tarefa aqui!</h2>
+            <div class="input-group">
+                <label for="task-name">Tarefa:</label>
+                <input type="text" id="task-name" placeholder="Nome da Tarefa" required>
+            </div>
+            <div class="input-group">
+                <label for="task-deadline">Prazo:</label>
+                <input type="date" id="task-deadline">
+            </div>
+            <div class="input-group">
+                <label for="task-description">Descrição:</label>
+                <textarea id="task-description" placeholder="Adicione uma descrição..."></textarea>
+            </div>
+            <button type="submit" id="addElement">Adicionar Tarefa</button>
+        </form>
+    
+        <ul id="container">
+            </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
